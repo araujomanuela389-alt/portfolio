@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Conheça minha formação acadêmica e cursos na área de tecnologia.">
+
+    <title>Formação | Manuela</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .descricao-formacao {
+            max-width: 650px;
+            margin: 20px auto 45px;
+            line-height: 1.7;
+            color: #aaa;
+        }
+
+        .bloco-formacao {
+            max-width: 850px;
+            margin: 0 auto;
+        }
+
+        .formacao-card,
+        .curso-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(139, 92, 246, 0.25);
+            border-radius: 15px;
+            padding: 30px;
+            text-align: left;
+            transition: 0.3s;
+        }
+
+        .formacao-card:hover,
+        .curso-card:hover {
+            transform: translateY(-5px);
+            border-color: #8b5cf6;
+        }
+
+        .formacao-tipo {
+            color: #a78bfa;
+            font-size: 13px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            margin-bottom: 15px;
+        }
+
+        .formacao-card h2 {
+            font-size: 23px;
+            margin-bottom: 10px;
+        }
+
+        .formacao-card h3 {
+            color: #a78bfa;
+            font-size: 16px;
+            margin-bottom: 18px;
+        }
+
+        .formacao-card p:not(.formacao-tipo) {
+            color: #aaa;
+            line-height: 1.7;
+        }
+
+        .formacao-periodo {
+            display: inline-block;
+            margin-top: 22px;
+            padding: 8px 14px;
+            border-radius: 20px;
+            color: #c4b5fd;
+            background: rgba(139, 92, 246, 0.15);
+            font-size: 13px;
+        }
+
+        .titulo-cursos {
+            margin: 65px 0 30px;
+            font-size: 25px;
+        }
+
+        .titulo-cursos span {
+            color: #a78bfa;
+        }
+
+        .grade-cursos {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 25px;
+            max-width: 850px;
+            margin: 0 auto;
+        }
+
+        .curso-card h3 {
+            color: #a78bfa;
+            font-size: 20px;
+            margin-bottom: 12px;
+        }
+
+        .curso-card p {
+            color: #aaa;
+            line-height: 1.7;
+        }
+
+        @media (max-width: 600px) {
+            .grade-cursos {
+                grid-template-columns: 1fr;
+            }
+
+            .formacao-card,
+            .curso-card {
+                padding: 22px;
+            }
+
+            .formacao-card h2 {
+                font-size: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">manuela<span>.dev</span></a>
+
+            <ul class="menu">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="sobre.html">Sobre mim</a></li>
+                <li><a href="habilidades.html">Habilidades</a></li>
+                <li><a href="projetos.html">Projetos</a></li>
+                <li><a href="formacao.html" class="ativo">Formação</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="pagina-conteudo">
+
+        <p class="subtitulo">MINHA JORNADA DE APRENDIZADO</p>
+
+        <h1>Formação <span>acadêmica.</span></h1>
+
+        <p class="descricao-formacao">
+            Minha trajetória acadêmica e os cursos que contribuem
+            para meu desenvolvimento profissional.
+        </p>
+
+        <section class="bloco-formacao">
+
+            <div class="formacao-card">
+
+                <p class="formacao-tipo">GRADUAÇÃO</p>
+
+                <h2>Análise e Desenvolvimento de Sistemas</h2>
+
+                <h3>Fundação Getulio Vargas (FGV)</h3>
+
+                <p>
+                    Graduação voltada ao desenvolvimento de sistemas,
+                    programação, banco de dados e fundamentos da tecnologia.
+                </p>
+
+                <span class="formacao-periodo">Em andamento</span>
+
+            </div>
+
+        </section>
+
+        <h2 class="titulo-cursos">Cursos <span>complementares.</span></h2>
+
+        <section class="grade-cursos">
+
+            <div class="curso-card">
+                <h3>Excel</h3>
+                <p>
+                    Curso de Excel em andamento, com foco no desenvolvimento
+                    de conhecimentos em planilhas e organização de dados.
+                </p>
+            </div>
+
+            <div class="curso-card">
+                <h3>Python</h3>
+                <p>
+                    Estudos de Python, desenvolvendo conhecimentos em
+                    lógica de programação e conceitos da linguagem.
+                </p>
+            </div>
+
+            <div class="curso-card">
+                <h3>HTML e CSS</h3>
+                <p>
+                    Estudos de desenvolvimento web, com foco na estruturação
+                    de páginas utilizando HTML e na estilização de interfaces
+                    com CSS.
+                </p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Manuela.dev. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
